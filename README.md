@@ -1,4 +1,4 @@
-# BSCS-Semester-1-Programs# BSCS Semester 1 Programs
+# BSCS Semester 1 Programs
 
 I am a BSCS student at Government Sadiq College Women University, Bahawalpur.
 This repository contains my C++ practice programs from my first semester.
@@ -9,4 +9,5 @@ This repository contains my C++ practice programs from my first semester.
 
 ## Language
 C++
+
 My 1st programming practice as a BSCS Student
